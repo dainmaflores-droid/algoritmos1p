@@ -1,0 +1,13 @@
+programa de dainma maria flores prado
+print ("calculo de la pendiente de una recta")
+x1=float(input("ingresa x1:")
+y2=float(input("ingresa y2:")
+x2=float(input("ingresa x2:")
+y2=float(input("ingresa y2:")
+
+if x2==x1
+prinr("la endiente no se puede calcular(division entre cero))
+else 
+m=(y2-y1)(x2-x1)
+  print("la pendiente es m 2")
+
